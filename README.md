@@ -11,6 +11,7 @@ I skip the fluff. I architect, build, and scale high-performance web application
 - **Pixel-Perfect Execution:** Bridging heavy business logic with sleek, modern design.
 
 ### 🧊 Current Focus
+- 🤖 Building **AgentScope** — a visual AI workflow builder where engineers and business owners design workflows together in one shared chat and canvas, then prove them with example cases before anything gets published. `Next.js` • `TypeScript` • `React Flow` • local LLMs via `Ollama`
 - 🛠️ Building **VAULT.X** — an interactive 3D digital vault and configurator using `Three.js` and `React`.
 
 ### 💻 Core Stack
